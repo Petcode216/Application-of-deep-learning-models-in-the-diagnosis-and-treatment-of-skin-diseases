@@ -16,12 +16,11 @@ pythonenv*
 **/.ipynb_checkpoints/
 
 # Local project outputs and generated artifacts
-outputs/
+
 checkpoints/
 logs/
 wandb/
 mlruns/
-.tensorboard/
 *.ckpt
 *.pth
 *.pt

@@ -1,0 +1,68 @@
+# Python bytecode and virtual environments
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+pythonenv*
+
+# Jupyter / notebooks
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Local project outputs and generated artifacts
+outputs/
+checkpoints/
+logs/
+wandb/
+mlruns/
+.tensorboard/
+*.ckpt
+*.pth
+*.pt
+*.onnx
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.h5
+*.hdf5
+*.pkl
+*.joblib
+
+# Large dataset directories and model weights
+# These are downloaded locally and should not be pushed to GitHub.
+data/
+!data/.gitkeep
+!data/README.md
+notebooks/**/models/
+notebooks/**/*.onnx
+notebooks/**/*.zip
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Environment/config secrets
+.env
+.env.*
+*.secret
+
+# Coverage / test cache
+.coverage
+.pytest_cache/
+htmlcov/
+
+# Miscellaneous generated files
+*.log
+*.tmp
+*.bak

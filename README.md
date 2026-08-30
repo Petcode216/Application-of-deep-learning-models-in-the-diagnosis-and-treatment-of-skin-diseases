@@ -1,12 +1,12 @@
 # Skin Disease Detection and Segmentation
 
-This repository contains a PyTorch-based skin lesion analysis project focused on medical image understanding. The project includes experiments and notebooks for:
+This repository contains a PyTorch-based skin lesion analysis project focused on medical image understanding. It is primarily a notebook-based research project for:
 
 - Skin lesion segmentation using HAM10000 and ISIC2018 datasets
-- Skin disease classification using the ISIC 2019/2020-style augmented dataset and EfficientNet-B4
-- Exploratory data analysis (EDA), visualization, and preprocessing utilities
+- Skin disease classification using a local augmented dataset and EfficientNet-B4
+- Exploratory data analysis (EDA), visualization, and preprocessing workflows
 
-The codebase is organized around notebooks and a small support package under `src/`.
+This repo is intentionally lightweight: it stores notebooks, documentation, and project config, while large datasets and trained model artifacts remain local and are excluded from Git.
 
 ## Project overview
 
@@ -18,8 +18,9 @@ The project currently includes:
 - `notebooks/HAM10000/` — HAM10000 segmentation experiments
 - `notebooks/ISIC2018/` — ISIC2018 EDA and segmentation workflows
 - `notebooks/ISIC19_12/` — EfficientNet-B4 classification experiments
-- `src/ISIC2018/data_preparation/` — dataset inspection and visualization helpers
 - `outputs/` — model output artifacts such as predictions, plots, checkpoints, and TensorBoard logs
+
+There is no application source package in this repo; the work is organized as notebooks and local data folders.
 
 ## Important: large assets are not committed to Git
 
@@ -48,10 +49,8 @@ SkinDisease_Project/
 │   ├── ISIC2018/
 │   └── ISIC19_12/
 ├── outputs/
-├── src/
-│   └── ISIC2018/
-│       └── data_preparation/
-└── .venv/   # local virtual environment (ignored by git)
+├── .venv/   # local virtual environment (ignored by git)
+└── .ipynb_checkpoints/  # temporary Jupyter state (ignored by git)
 ```
 
 ## Requirements
@@ -180,29 +179,16 @@ Before running them, ensure that the required dataset and model directories exis
 - For portability, prefer converting those paths to relative paths or environment variables in your local copy.
 - Some training runs produce large output files in `outputs/` and `notebooks/**/models/`; these should remain local and excluded from version control.
 
-## Git workflow
-
-This repository is intended to track only code, notebooks, documentation, and small configuration files. Large datasets and trained model artifacts are intentionally omitted via `.gitignore`.
-
-When you are ready to commit and push:
-
-```bash
-git status
-git add .
-git commit -m "Initial project setup"
-git branch -M main
-git remote add origin <your-github-repo-url>
-git push -u origin main
-```
 
 ## Suggested project conventions
 
-For a cleaner Git workflow, keep the following datasets local and out of GitHub:
+For a cleaner Git workflow, keep the following datasets and generated files local and out of GitHub:
 
 - `data/`
 - `outputs/`
 - `notebooks/**/models/`
-- any `*.zip`, `*.pth`, `*.pt`, `*.onnx`, `*.ckpt` artifacts
+- `*.zip`, `*.pth`, `*.pt`, `*.onnx`, `*.ckpt`
+- any intermediate training artifacts or cached results
 
 ## License
 

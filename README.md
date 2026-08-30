@@ -1,5 +1,14 @@
 # Skin Disease Detection and Segmentation
 
+<p align="center">
+  <img alt="Python" src="https://img.shields.io/badge/Python-3.10%20%7C%203.11-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-2.x-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
+  <img alt="CUDA" src="https://img.shields.io/badge/CUDA-Enabled-76B900?style=for-the-badge&logo=nvidia&logoColor=white" />
+  <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-4.x-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
+  <img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
+  <img alt="License" src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" />
+</p>
+
 This repository contains a PyTorch-based skin lesion analysis project focused on medical image understanding. It is primarily a notebook-based research project for:
 
 - Skin lesion segmentation using HAM10000 and ISIC2018 datasets
@@ -192,7 +201,9 @@ For a cleaner Git workflow, keep the following datasets and generated files loca
 
 ## License
 
-This project does not currently include a formal license file. Add one if you intend to publish the repository publicly.
+This project is licensed under the MIT License.
+
+See the [LICENSE](LICENSE) file for details.
 
 ## Contact / next steps
 
